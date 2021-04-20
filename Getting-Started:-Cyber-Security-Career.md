@@ -38,7 +38,7 @@ For bonus points, you can build a home lab (https://github.com/socrates-philosop
 
 4. Get an entry-level role in IT.
 
-Complete online training courses, get hands-on experience, and earn certifications.
+Complete online training courses, get [hands-on experience](https://github.com/socrates-philosophies/Career-Development/wiki/4.-Project-Ideas), and earn certifications.
 
 When should you start sending out resumes?
 
