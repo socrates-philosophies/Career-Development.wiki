@@ -82,4 +82,4 @@ Check out a nice compilation by discipline [here](https://pauljerimy.com/securit
 
 > Avoid [Shiny Object Syndrome](https://cristinamagro.com/shiny-object-syndrome-in-cybersecurity/) by focusing on one specialization and certification at a time.
 
-> **(This process isn't linear.)**
+> **(This process is cyclical and should be used as a guide.)**
