@@ -62,7 +62,7 @@ You will want to show potential employers the skills you have gained in your stu
 * Cyber Security Career Advice: https://youtu.be/34D6X-FK7C8
 * Cybersecurity Education Options: https://www.youtube.com/watch?v=BlMgY06kG3M
 
-### Step 4 (optional): Earn certifications.
+### Step 4 _(optional)_: Earn certifications.
 
 **Foundational Certifications:**
 
@@ -74,10 +74,12 @@ You will want to show potential employers the skills you have gained in your stu
 
 ### Step 5: Get an entry-level role in IT.
 
-After having between 2 - 4 projects under your belt nd completing one or all of the foundational certifications above, start applying for entry-level / junior level jobs. Start sending out your resume once you can have a conversation about the skills and training you have listed on your resume. You'll have plenty of rejections, but it is part of the learning process. 
+After having between 2 - 4 projects under your belt and completing one or all of the foundational certifications above, start applying for entry-level / junior level jobs. Start sending out your resume once you can have a conversation about the skills and training you have listed on your resume. You'll have plenty of rejections, but it is part of the learning process. 
 
 ### Step 6: Earn specialization certifications.
 
 Check out a nice compilation by discipline [here](https://pauljerimy.com/security-certification-roadmap/).
 
 > Avoid [Shiny Object Syndrome](https://cristinamagro.com/shiny-object-syndrome-in-cybersecurity/) by focusing on one specialization and certification at a time.
+
+> **(This process isn't linear.)**
