@@ -1,21 +1,68 @@
-## Just starting out in IT?
+# Just starting out in IT?
 
-1. Decide on a career goal in IT and / or information security.
+### Step 1. Decide on a career goal in IT and / or information security.
 
-_Need some ideas?_
+> Many times, individuals are afraid of getting started because they feel they will be stuck in the role or career path for the length of their career. In IT, if you start somewhere you don't find appealing, you can transition to a different role, taking with you a number of skills (such as troubleshooting, problem solving, networking, and many more).
+>
+> For example, you can start as a help desk analyst, then transition to a security engineer. If you start as a network engineer, you can transition to a cryptographer. A cloud administrator can transition to penetration tester. A malware analyst to an incident responder. You get the picture.
+>
+> It's important to simply get started and get hands on experience so you can go from novice to expert.
+
+![Novice to Expert Steps](https://student-prod.s3.amazonaws.com/ckeditor_assets/pictures/2307/content_ing_student_be_starterjob_premier_emploi_de_novice_a_expert.jpg) <br />
+(Figure 1.0 Reference: https://bit.ly/3nCJCpA)
+
+> As you learn, your knowledge and skills will improve and you will become more assertive about what you know.
+
+![Assessment of Knowledge](https://www.abdn.ac.uk/medical/assessment-central/assets/images/medicine/workplace-based-assessments/millers-pyramid.png) <br />
+(Figure 2.0 Reference: https://bit.ly/2Sl0LbV)
+
+_Need some ideas on what career would be a good place to start?_
 
 Check out some of these resources: 
 
 * https://www.comptia.org/content/lp/red-team-vs-blue-team-which-are-you
-* _(adding more resources soon)_
+* https://blog.ongig.com/job-titles/cyber-security-job-titles/
+* https://www.cyberdegrees.org/jobs/
+* https://securityintelligence.com/articles/how-to-choose-a-cybersecurity-career-path/
+* https://www.varonis.com/blog/cybersecurity-careers/
 
-If you know what you want to do, great.
+If you know what you want to do, great. But even if you don't, that's fine.
 
-_Still not sure what you want to do?_
+It's important to simply get started, and everyone who plans to pursue a technical role starts in a similar way: by gaining foundational knowledge (networking and security).
 
-It's alright. It's important to simply get started, and everyone starts in a similar way: by gaining foundational knowledge.
+> Note: Even if you don't plan on pursuing a technical role, understanding the basics of networking and security are beneficial.
 
-2. Study and earn foundational certifications.
+### Step 2: Plan your goals and studies for one year.
+
+- What skills are you looking to gain?
+- What courses will you complete?
+- What certification(s) will you earn?
+- What roles will you be applying to?
+
+### Step 3. Begin learning and practicing.
+
+Some individuals choose to pursue a post-secondary education, others the self-study route, and the rest will do a combination of the two. There is no right answer and it doesn't matter which route you choose to take. In the end, do what is best for you. 
+
+**Academic route:**
+
+Check out community colleges and affordable 4-year options such as Western Governors University (WGU).
+
+> Note: College internships are great ways of getting experience. Companies often hire interns as full-time employees.
+
+**Self-study route:**
+
+Use an online platform to practice labs, complete challenges, set up cloud environments, etc.
+
+Learning Platforms: edX, Udemy, Cybrary, PluralSight, LinkedIn Learning, Coursera, Udacity, Linux Academy (now ACloudGuru), Khan Academy, Alison, FutureLearn, Pentester Academy, SecurityBlueTeam, Hacker101, Bugcrowd University, Microsoft Virtual Academy, and more.
+
+You will want to show potential employers the skills you have gained in your studies. Check out [project ideas](https://github.com/socrates-philosophies/Career-Development/wiki/4.-Project-Ideas).
+
+**Resources:**
+
+* Cyber Security Career Advice: https://youtu.be/34D6X-FK7C8
+* Cybersecurity Education Options: https://www.youtube.com/watch?v=BlMgY06kG3M
+
+### Step 4 (optional): Earn certifications.
 
 **Foundational Certifications:**
 
@@ -23,23 +70,14 @@ It's alright. It's important to simply get started, and everyone starts in a sim
 * CompTIA Network+: good for networking knowledge and preparing for the CCNA certification
 * CompTIA Security+: good for information security knowledge
 
-> Note: You don't have to sit for all these exams but it is good to learn from each certification, especially if you plan on pursuing a technical role in IT.
+> Note: You don't have to sit for all these exams but it is good to learn from each certification, especially if you plan on pursuing a technical role in IT. While this step is optional, there are many benefits to earning certifications. 
 
-**Resources:**
+### Step 5: Get an entry-level role in IT.
 
-* Cyber Security Career Advice: https://youtu.be/34D6X-FK7C8
-* Security Certifications: https://pauljerimy.com/security-certification-roadmap/
+After having between 2 - 4 projects under your belt nd completing one or all of the foundational certifications above, start applying for entry-level / junior level jobs. Start sending out your resume once you can have a conversation about the skills and training you have listed on your resume. You'll have plenty of rejections, but it is part of the learning process. 
 
-3. Begin learning and practicing. Use an online platform to practice labs, complete challenges, set up cloud environments, etc.
+### Earn specialization certifications.
 
-Learning Platforms: edX, Udemy, Cybrary, PluralSight, LinkedIn Learning, Coursera, Udacity, Linux Academy (now ACloudGuru), etc.
+Check out a nice compilation by discipline [here](https://pauljerimy.com/security-certification-roadmap/).
 
-For bonus points, you can build a home lab (https://github.com/socrates-philosophies/Career-Development/wiki/4.-Project-Ideas#home-lab) and replicate the cloud environments on the learning platforms.
-
-4. Get an entry-level role in IT.
-
-Complete online training courses, get [hands-on experience](https://github.com/socrates-philosophies/Career-Development/wiki/4.-Project-Ideas), and earn certifications.
-
-When should you start sending out resumes?
-
-Once you can have a conversation about the skills and training you have listed on your resume. You'll have plenty of rejections, but it is part of the learning process. 
+> Avoid [Shiny Object Syndrome](https://cristinamagro.com/shiny-object-syndrome-in-cybersecurity/) by focusing on one specialization and certification at a time.
