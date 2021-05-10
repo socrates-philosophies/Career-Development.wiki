@@ -76,10 +76,4 @@ You will want to show potential employers the skills you have gained in your stu
 
 After having between 2 - 4 projects under your belt and completing one or all of the foundational certifications above, start applying for entry-level / junior level jobs. Start sending out your resume once you can have a conversation about the skills and training you have listed on your resume. You'll have plenty of rejections, but it is part of the learning process. 
 
-### Step 6: Earn specialization certifications.
-
-Check out a nice compilation by discipline [here](https://pauljerimy.com/security-certification-roadmap/).
-
-> Avoid [Shiny Object Syndrome](https://cristinamagro.com/shiny-object-syndrome-in-cybersecurity/) by focusing on one specialization and certification at a time.
-
-> **(This process is cyclical and should be used as a guide.)**
+> **(This process is cyclical and should be used as a guide on your IT career journey. You will constantly update your skills and earn certifications that you are interested in earning for career progression and job promotions.)**
