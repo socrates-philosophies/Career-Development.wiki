@@ -1,0 +1,33 @@
+
+
+Hands-on practice combined with theoretical knowledge is how success happens in any field and industry. When looking to get into IT, many people make the mistake of studying to pass an exam, or think that once they have certifications they will get a job. Certifications and degrees are building blocks, a way to help start one's career or specialize in a specific area. They don't guarantee results but they do help you stand out. It is up to you to decide whether it is worth it for you to earn any of these.
+
+After earning a few certifications, you will continue to learn and test yourself along the way. When approached with a certain mindset, certifications are beneficial as a way to gauge your knowledge and prove to a potential employer that you have the minimum required knowledge. A certification, like many things in life, is optional and up to you to determine whether it makes sense to pursue.
+
+While the IT industry has no set standard on what certifications to get started, there is a lack of appreciation for the relatively low barrier to entry. A doctor puts in 10+ years, a lawyer 5+ years, an engineer 4+ years, with each role having multiple licenses to pass in order to practice. In IT, for many sectors, the suggested foundation is a technical degree (though that is slowly changing) and / or CompTIA certifications (as they are vendor neutral), then vendor specific or specialized certifications such as the CCNA, CISA, or OSCP. While earning a degree or studying for a certification, you'll also be practicing in a home environment and engaging in labs. An individual can then find themselves in an entry level role within a year.
+
+**Are certifications and degrees worth it?** Depends on your expectation and your investment (money and time).
+
+One problem generally encountered by those entering the field is that there is a mismatch between reality and one's expectations. There is the expectation that certifications will get an individual a job, a more senior role, or a high paying / six figure salary. This creates frustration and individuals feel that they have wasted time and money.
+
+Let's do an analysis of time and money for someone looking to get into IT as a help desk analyst, network technician, or similar role.
+
+| |       Investment       |
+| :------------- | :----------: |
+| Time          | 6 months       |
+| CompTIA Network+ | $273 (discount applied) |
+| CCNA | $300 |
+| CompTIA Security+  | $296 (discount applied) |
+| Online learning platform | $300 ($50/month for 6 months) |
+|  Total cost | $1169 |
+| Result |  $18/hour, $37500/yr|
+
+The initial investment was less than $1200 to get a job paying at least $37500 (note that in many areas, the starting pay is a lot more than that).
+
+> Be on the look out for discount prices. Check out [Cybrary Exam Marketplace](https://www.cybrary.it/info/certification-exam-marketplace/) (US only) and [GetCertified4Less](https://getcertified4less.com/comptia-network-certification/}. If you are a student or an active member in the military, many vendors provide discounted exam rates. CompTIA also has beta exams for $50 every now and then. Microsoft offers free exam vouchers for completing challenges. Juniper offers discount rates from time to time.
+
+When certifications (and degrees) are used as intended, and viewed from a personal development perspective, individuals are better able to invest in themselves and their careers. It is easy to want to jump directly to the high paying certification suggested on a site without factoring the depth of knowledge that those high earners have gained over the years. They have worked their way from the foundation knowledge to more specialized areas. In the end, not laying a good foundation usually comes back around to bite you. If you plan on working in a technical role, understand networking. If you study for the Network+ exam and can afford to take it, do so because it never hurts to have more knowledge. You might as well see where you are.
+
+When it comes to whether or not to get a degree, that is again a personal choice. If you decide to go to a college or university, consider how much it will cost you or how much debt you will end up with at the end. There are different ways of approaching college (such as attending part-time or while working or completely online) and there are also cheaper options out there such as Western Governors University (WGU). 
+
+> If you are not interested in WGU, there are similar [options](https://www.reddit.com/r/ITCareerQuestions/comments/79acj9/here_are_some_alternatives_to_wgu_for_an_online/) you can check out.
