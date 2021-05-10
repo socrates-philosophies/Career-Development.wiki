@@ -10,13 +10,17 @@
 
 **Resource(s):**
 
-https://squadex.com/insights/devops-skills-success/
+* https://devops.com/what-is-devops/
+* https://www.cybrary.it/course/devsecops-fundamentals/
+* https://app.pluralsight.com/library/courses/devops-big-picture
+* https://squadex.com/insights/devops-skills-success/
 > Check out the section "3. Understanding of Major DevOps Tools".
 >
 > Tip: Spend a few weeks / months getting familiar with one tool from each column.
 
-**Certifications (Optional):**
+**Certifications:**
 
 * Azure DevOps Engineer (https://docs.microsoft.com/en-us/learn/certifications/roles/devops-engineer)
 * AWS DevOps Engineer Professional (https://aws.amazon.com/certification/)
 * Google Cloud Platform - Cloud DevOps Engineer (Professional) (https://cloud.google.com/certification/)
+* And more (https://www.whizlabs.com/blog/best-devops-certifications/)
