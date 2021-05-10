@@ -1,0 +1,11 @@
+Before continuing with this section, make sure to check out, [Getting Started in IT](https://github.com/socrates-philosophies/Career-Development/wiki/Getting-Started-in-IT), as the building blocks for a cybersecurity career start by understanding the elements of IT.
+
+**What is your intended area of specialization in cyber security?**
+
+Cyber / Information Security is a big space with focuses in areas such as network security, risk management, malware analysis, defensive and / or offensive security, cloud security, IoT, forensics, incident response, malware analysis, etc.
+
+> Avoid [Shiny Object Syndrome](https://cristinamagro.com/shiny-object-syndrome-in-cybersecurity/) by focusing on one specialization and certification at a time.
+
+**Earn specialization certifications.**
+
+Check out a nice compilation by discipline [here](https://pauljerimy.com/security-certification-roadmap/).
