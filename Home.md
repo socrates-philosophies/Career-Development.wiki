@@ -7,7 +7,7 @@ Check out the following pages:
 * [Mock Interviews](https://github.com/socrates-philosophies/Career-Development/wiki/3.-Mock-Interviews)
 * [Project Ideas](https://github.com/socrates-philosophies/Career-Development/wiki/4.-Project-Ideas)
 * [Resources](https://github.com/socrates-philosophies/Career-Development/wiki/5.-Resources) <br />
-* Getting Started in Career:
+* Getting Started Series:
     - [IT - General](https://github.com/socrates-philosophies/Career-Development/wiki/Getting-Started-in-IT)
     - [Cybersecurity](https://github.com/socrates-philosophies/Career-Development/wiki/Getting-Started:-Cyber-Security-Career)
     - [Dev(Sec)Ops](https://github.com/socrates-philosophies/Career-Development/wiki/Getting-Started:-Dev(Sec)Ops-Engineer-Career)
