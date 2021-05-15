@@ -1,31 +1,76 @@
 There are a lot of resources out there. Doesn't matter which ones you decide to go with - find the ones you like, join their social media channels, and check in regularly to see what is happening in the world (a couple of times a week is fine).
 
-### Certifications:
+# Social Media:
 
-* https://discord.gg/certstation
+Discord:
 
-### News:
+* Certifications: https://discord.gg/certstation
+* TryHackMe: https://discord.gg/nDugR5hH
+* https://discord.gg/hackthebox
+
+Telegram:
+
+* Malware Research: https://t.me/MalwareResearch
+* Incident Response: https://t.me/IncidentResponse
+* HackTheBox (Global): https://t.me/HackTheBox_Global
+* OSCP: https://t.me/OSCP_training & https://t.me/oscp_osce_master
+* Bug Bounty: https://t.me/thebugbountyhunter
+
+# News:
 
 * https://www.thehackernews.com
 * https://www.darkreading.com
 
-### Podcasts:
+# Podcasts:
 
 * https://digitalguardian.com/blog/best-information-security-podcasts
 * https://open.spotify.com/show/2gzCRDwngGYyazIriaoXFp?si=29d79afcf70f4df6
 
-Spotify: 
+### Spotify: 
+
+_News:_
+
+* [SANS Internet Stormcenter Daily](https://open.spotify.com/show/6oeUmMwv1AQpdYNHmOE4A0?si=9B2LpQS-QT-OMIHQs3Ee4A)
+* [UK Security Brief](https://open.spotify.com/show/2DNInGYBpBBPJ8UOBp1cEN?si=yUBGFXlZQdO_1R2CSsTsRw)
+
+_Overview / Informational:_
+
+* [The Cybrary Podcast](https://open.spotify.com/show/3ZgT6fgd4rIvCaM45pnIkB?si=a9xhQG-cRGapVCsUsd3oEg)
+* [Cybercroissant](https://open.spotify.com/show/5NqSsocQEOMuKykQJ9zjkl?si=4de653f7124c4052)
+* [Pwned: The Information Security Podcast](https://open.spotify.com/show/2lJ71icPx2M4IUcRnSSZTC?si=BwsfI-QuRWWI2D2875EcwA)
+* [TechForce Cyber Podcast](https://open.spotify.com/show/1d2UM0C4QM5nnPGwvSIPYP?si=3jEY12zxRnO7tzFQ9ZBqeQ)
+* [Unsecurity: Information Security Podcast](https://open.spotify.com/show/2qFDx2nwwZluizP1W4VXLf?si=cHjrAPM8Rhm-F4rAKkpseA)
+* [The DYOPATH Podcast](https://open.spotify.com/show/5j4TtPTovREw3pXWtqK9DG?si=sErWeUU_S0-ZeKJjTft13Q)
+* [Cybersecurity and Videogames (Italian)](https://open.spotify.com/show/6pAlrD3bTelMK2O0yMXvkZ?si=9475d04215dd49f7)
+* [Cyber Security Reading](https://open.spotify.com/show/12caB939kPiJumI2KVehUU?si=hM0ApjA-RqGM1tWaTFxydw)
+* [EC-Council](https://open.spotify.com/show/0N8UUTzL8p64IrgUudl0fQ?si=07af792743d94196)
+* [Parabellum - Cyberbit Podcast](https://open.spotify.com/show/4draL7qZcb9vbgFidMvfio?si=eJ1b_9zaQ6uLcG65Hj8lFg)
+* [Information Technology Drink (Italian)](https://open.spotify.com/show/7Fn3i7g0dd2QH2tZur3qEq?si=dgZCEcnuThijDe5esjBLfA)
+
+_Career:_
 
 * [Breaking into CyberSecurity](https://open.spotify.com/show/16hs6zYtLa4iS4RTcyNF71?si=022c86942b284458)
+
+_Defensive / Blue Team:_
+
+* [Blue Security](https://open.spotify.com/show/2DU2R5Zkb2Ic0yuurlqveZ?si=nALGbGo2Rnu8zbv2Wv93aw)
+
+_Offensive / Red Team:_
+
 * [Diary of Hackers](https://open.spotify.com/show/7EmzeZ2mKeYf1BzBfADn9a?si=ba069f2190814ac0)
-* [Phishing Bytes](https://open.spotify.com/show/21qRxjqvUX3CGHz2r7FwBw?si=d181649699584fbe)
-* [The Security Podcast](https://open.spotify.com/show/2uox9IH0wkpuvXPTxFK5A2?si=88afa1a6f06b4802)
-* [Cybercroissant](https://open.spotify.com/show/5NqSsocQEOMuKykQJ9zjkl?si=4de653f7124c4052)
+* [Black Hills Information Security](https://open.spotify.com/show/5JcgajysqCIYNPIR9ICcFe?si=9a56dc3f76314524)
+
+_Cloud:_
+
+* [Cloud Security Podcast](https://open.spotify.com/show/6LZgeh4GecRYPc0WrwMB4I?si=5ea494a7a5d9406f)
+* [The Cloud Security Mindset](https://open.spotify.com/show/15oGl4WAd9Cy9LZ7K0oT33?si=wK97Qk-kQzWKywxkwSJgXg)
+* [Leaders in Cloud](https://open.spotify.com/show/5lrIVYMGRELQ07CkZn4mQl?si=QQ8pu2zyTyib7k947Xpc2Q)
+
+_Industrial Control Systems:_
+
+* [(CS) AI Podcast Show)](https://open.spotify.com/show/7JVVSdCidMxXXeGtVLnHMS?si=p5hMMCiERv2Ys2ycZ3lA6Q)
+
+_Privacy:_
+
+* [Privacy for Plebs](https://open.spotify.com/show/3GikT9PSPfXtzWrydcJYPb?si=5kPWWJ6fSsSkzvMcqKYnMw)
 * [Privacy by Design](https://open.spotify.com/show/1KVlPUf49HJ8GoRK5UC4LR?si=02624071fae244c9)
-* [Cybersecurity and Videogames (Italian)](https://open.spotify.com/show/6pAlrD3bTelMK2O0yMXvkZ?si=9475d04215dd49f7)
-* [EC-Council](https://open.spotify.com/show/0N8UUTzL8p64IrgUudl0fQ?si=07af792743d94196)
-* [Cybersecurity Magazine Podcast](https://open.spotify.com/show/0coJNN8wQq2RpSKW0jBpdN?si=TVeMRWx7QQG3jEbAJtzhvA)
-
-
-
-
