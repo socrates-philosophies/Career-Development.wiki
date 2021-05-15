@@ -2,19 +2,32 @@ There are a lot of resources out there. Doesn't matter which ones you decide to 
 
 # Social Media:
 
-Discord:
+### Discord:
 
 * Certifications: https://discord.gg/certstation
 * TryHackMe: https://discord.gg/nDugR5hH
-* https://discord.gg/hackthebox
+* HackTheBox: https://discord.gg/hackthebox
+* Tib3rius: https://discord.com/invite/4qrvKMh
 
-Telegram:
+### Telegram:
 
 * Malware Research: https://t.me/MalwareResearch
 * Incident Response: https://t.me/IncidentResponse
 * HackTheBox (Global): https://t.me/HackTheBox_Global
 * OSCP: https://t.me/OSCP_training & https://t.me/oscp_osce_master
 * Bug Bounty: https://t.me/thebugbountyhunter
+
+### Twitch:
+
+_Linux:_
+
+* https://www.twitch.tv/rwxrob
+* https://www.twitch.tv/linuxtips (Portuguese)
+
+_Hacking:_
+
+* https://www.twitch.tv/hackthebox/
+* https://www.twitch.tv/thecybermentor
 
 # News:
 
