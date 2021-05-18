@@ -37,7 +37,6 @@ _Hacking:_
 # Podcasts:
 
 * https://digitalguardian.com/blog/best-information-security-podcasts
-* https://open.spotify.com/show/2gzCRDwngGYyazIriaoXFp?si=29d79afcf70f4df6
 
 ### Spotify: 
 
@@ -45,6 +44,7 @@ _News:_
 
 * [SANS Internet Stormcenter Daily](https://open.spotify.com/show/6oeUmMwv1AQpdYNHmOE4A0?si=9B2LpQS-QT-OMIHQs3Ee4A)
 * [UK Security Brief](https://open.spotify.com/show/2DNInGYBpBBPJ8UOBp1cEN?si=yUBGFXlZQdO_1R2CSsTsRw)
+* [Cybersecurity Unplugged](https://open.spotify.com/show/2gzCRDwngGYyazIriaoXFp?si=29d79afcf70f4df6)
 
 _Overview / Informational:_
 
