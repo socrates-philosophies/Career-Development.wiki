@@ -11,3 +11,4 @@ Check out the following pages:
     - [IT - General](https://github.com/socrates-philosophies/Career-Development/wiki/Getting-Started-in-IT)
     - [Cybersecurity](https://github.com/socrates-philosophies/Career-Development/wiki/Getting-Started:-Cyber-Security-Career)
     - [Dev(Sec)Ops](https://github.com/socrates-philosophies/Career-Development/wiki/Getting-Started:-Dev(Sec)Ops-Engineer-Career)
+    - [Podcast Series: Breaking Into Cybersecurity](https://github.com/socrates-philosophies/Career-Development/wiki/Series:-Breaking-Into-Cybersecurity-(Spotify-Podcast)-Episode-Guide-and-Resources)
