@@ -6,7 +6,7 @@ Episode: [Special Edition: Breaking Into Cybersecurity Job Search Tips](https://
 Episode: [AMA](https://open.spotify.com/episode/6wuB5v1gOti8mAVbWrMF20?si=cf3f34c5deaf439b) (10.10.2020)
 * Focused Topic(s): Training programs and being new to the field
 
-Episode: [AMA](https://open.spotify.com/episode/4yeLYmsJLpnW9UPsKrYDMo?si=82b0cf9462c34986) (10.18.20)
+Episode: [AMA](https://open.spotify.com/episode/4yeLYmsJLpnW9UPsKrYDMo?si=82b0cf9462c34986) (10.18.2020)
 * Focused Topic(s): Resume tips from a recruiter
 * Resources: https://www.jobscan.co (tool to optimize your resume and cover letter), https://huntr.co/ (Job Application Tracker & CRM)
 
