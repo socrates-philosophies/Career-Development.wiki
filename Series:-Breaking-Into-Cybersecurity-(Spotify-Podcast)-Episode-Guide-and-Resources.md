@@ -1,9 +1,9 @@
 Breaking Into Cybersecurity (Spotify / YouTube series): A series useful for anyone looking to break or transition into cybersecurity. The hosts bring in guests with less than 5 years of experience as well as industry leaders, hiring managers, and recruiters.
 
-Episode: [Special Edition: Breaking Into Cybersecurity Job Search Tips](https://open.spotify.com/episode/76GzdLHAcSM9TKOIyIjhHJ?si=0de5b250e2644871) (Mar 2020)
+Episode: [Special Edition: Breaking Into Cybersecurity Job Search Tips](https://open.spotify.com/episode/76GzdLHAcSM9TKOIyIjhHJ?si=0de5b250e2644871) (03.26.2020)
 * Focused Topic(s): Job hunting and how things have changed and stayed the same during the pandemic
 
-Episode: [AMA](https://open.spotify.com/episode/6wuB5v1gOti8mAVbWrMF20?si=cf3f34c5deaf439b) (Oct 2020)
+Episode: [AMA](https://open.spotify.com/episode/6wuB5v1gOti8mAVbWrMF20?si=cf3f34c5deaf439b) (10.10.2020)
 * Focused Topic(s): Training programs and being new to the field
 
 Episode: [AMA](https://open.spotify.com/episode/4yeLYmsJLpnW9UPsKrYDMo?si=82b0cf9462c34986) (10.18.20)
