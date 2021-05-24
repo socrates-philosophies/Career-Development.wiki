@@ -59,7 +59,7 @@ Use an online platform to practice labs, complete challenges, set up cloud envir
 
 Learning Platforms: edX, Udemy, Cybrary, PluralSight, LinkedIn Learning, Coursera, Udacity, Linux Academy (now ACloudGuru), Khan Academy, Alison, FutureLearn, Pentester Academy, SecurityBlueTeam, Hacker101, Bugcrowd University, Microsoft Virtual Academy, and more.
 
-You will want to show potential employers the skills you have gained in your studies. Check out [project ideas](https://github.com/socrates-philosophies/Career-Development/wiki/4.-Project-Ideas).
+You will want to show potential employers the skills you have gained in your studies. Check out some [project ideas](https://github.com/socrates-philosophies/Career-Development/wiki/5.-Project-Ideas) to work on and include on your resume.
 
 **Resources:**
 
@@ -71,7 +71,7 @@ You will want to show potential employers the skills you have gained in your stu
 **Foundational Certifications:**
 
 * CompTIA A+ (optional): good for hardware knowledge, starting in help desk or desktop support
-* CompTIA Network+: good for networking knowledge and preparing for the CCNA certification
+* CompTIA Network+: good for networking knowledge and preparing for the Cisco Certified Network Associate (CCNA) certification
 * CompTIA Security+: good for information security knowledge
 
 > Note: You don't have to sit for all these exams but it is good to learn from each certification, especially if you plan on pursuing a technical role in IT. While this step is optional, there are many benefits to earning certifications. 
