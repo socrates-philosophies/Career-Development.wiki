@@ -57,7 +57,7 @@ Check out community colleges and affordable 4-year options such as Western Gover
 
 Use an online platform to practice labs, complete challenges, set up cloud environments, etc.
 
-Learning Platforms: edX, Udemy, Cybrary, PluralSight, LinkedIn Learning, Coursera, Udacity, Linux Academy (now ACloudGuru), Khan Academy, Alison, FutureLearn, Pentester Academy, SecurityBlueTeam, Hacker101, Bugcrowd University, Microsoft Virtual Academy, and more.
+Learning Platforms: edX, Udemy, Cybrary, PluralSight, LinkedIn Learning, Coursera, Udacity, Linux Academy (now part of ACloudGuru), Khan Academy, Alison, FutureLearn, Pentester Academy, SecurityBlueTeam, Hacker101, Bugcrowd University, Microsoft Virtual Academy, and more.
 
 You will want to show potential employers the skills you have gained in your studies. Check out some [project ideas](https://github.com/socrates-philosophies/Career-Development/wiki/5.-Project-Ideas) to work on and include on your resume.
 
