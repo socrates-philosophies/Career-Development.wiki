@@ -32,6 +32,10 @@ It's important to simply get started, and everyone who plans to pursue a technic
 
 > Note: Even if you don't plan on pursuing a technical role, understanding the basics of networking and security are beneficial.
 
+**Transitioning to IT from another industry?**
+
+Use your domain expertise to leverage an IT role. Employers value someone who has both domain expertise in another industry and technical skills. Check out IT opportunities in your industry once you have gained the foundational IT knowledge (networking and security).
+
 ### Step 2: Plan your goals and studies for one year.
 
 - What skills are you looking to gain?
