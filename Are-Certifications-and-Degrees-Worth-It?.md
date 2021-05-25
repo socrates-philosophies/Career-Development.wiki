@@ -24,7 +24,7 @@ Let's do an analysis of time and money for someone looking to get into IT as a h
 |  Total cost | $1169 |
 | Result |  $18/hour, $37500/yr|
 
-The initial investment was less than $1200 to earn certifications that will help the individual get a job paying at least $37500 (note that in many areas, the starting pay is more than that). Was that $1200 well-spent? Only you can answer that.
+The initial investment was less than $1200 to earn certifications that will help the individual get a job paying at least $37500 (note that in many areas, the starting pay is more than that). Was that $1200 well-spent? Only you can answer that. However, it rarely hurts to have more certifications as long as earning them is done with purpose and not just to collect them.
 
 > Be on the look out for discount prices. Check out [Cybrary Exam Marketplace](https://www.cybrary.it/info/certification-exam-marketplace/) (US only) and [GetCertified4Less](https://getcertified4less.com/comptia-network-certification/}. If you are a student or an active member in the military, many vendors provide discounted exam rates. CompTIA also has beta exams for $50 every now and then. Microsoft offers free exam vouchers for completing challenges. Juniper offers discount rates from time to time.
 
