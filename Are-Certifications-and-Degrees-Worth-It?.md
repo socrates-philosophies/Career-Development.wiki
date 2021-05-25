@@ -10,6 +10,8 @@ While the IT industry has no set standard on what certifications to get started,
 
 One problem generally encountered by those entering the field is that there is a mismatch between reality and one's expectations. There is the expectation that certifications will get an individual a job, a more senior role, or a high paying / six figure salary. This creates frustration and individuals feel that they have wasted time and money.
 
+When certifications (and degrees) are used as intended, and viewed from a personal development perspective, individuals are better able to invest in themselves and their careers. It is easy to want to jump directly to the high paying certification suggested on a site without factoring the depth of knowledge that those high earners have gained over the years. They have worked their way from the foundation knowledge to more specialized areas. In the end, not laying a good foundation usually comes back around to bite you. If you plan on working in a technical role, understand networking. If you study for the Network+ exam and can afford to take it, do so because it never hurts to have more knowledge. You might as well see where you are.
+
 Let's do an analysis of time and money for someone looking to get into IT as a help desk analyst, network technician, or similar role.
 
 | |       Investment       |
@@ -25,8 +27,6 @@ Let's do an analysis of time and money for someone looking to get into IT as a h
 The initial investment was less than $1200 to get a job paying at least $37500 (note that in many areas, the starting pay is a lot more than that).
 
 > Be on the look out for discount prices. Check out [Cybrary Exam Marketplace](https://www.cybrary.it/info/certification-exam-marketplace/) (US only) and [GetCertified4Less](https://getcertified4less.com/comptia-network-certification/}. If you are a student or an active member in the military, many vendors provide discounted exam rates. CompTIA also has beta exams for $50 every now and then. Microsoft offers free exam vouchers for completing challenges. Juniper offers discount rates from time to time.
-
-When certifications (and degrees) are used as intended, and viewed from a personal development perspective, individuals are better able to invest in themselves and their careers. It is easy to want to jump directly to the high paying certification suggested on a site without factoring the depth of knowledge that those high earners have gained over the years. They have worked their way from the foundation knowledge to more specialized areas. In the end, not laying a good foundation usually comes back around to bite you. If you plan on working in a technical role, understand networking. If you study for the Network+ exam and can afford to take it, do so because it never hurts to have more knowledge. You might as well see where you are.
 
 When it comes to whether or not to get a degree, that is again a personal choice. If you decide to go to a college or university, consider how much it will cost you or how much debt you will end up with at the end. There are different ways of approaching college (such as attending part-time or while working or completely online) and there are also cheaper options out there such as Western Governors University (WGU). 
 
