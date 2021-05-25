@@ -24,10 +24,16 @@ Let's do an analysis of time and money for someone looking to get into IT as a h
 |  Total cost | $1169 |
 | Result |  $18/hour, $37500/yr|
 
-The initial investment was less than $1200 to get a job paying at least $37500 (note that in many areas, the starting pay is a lot more than that).
+The initial investment was less than $1200 to earn certifications that will help the individual get a job paying at least $37500 (note that in many areas, the starting pay is more than that). Was that $1200 well-spent? Only you can answer that.
 
 > Be on the look out for discount prices. Check out [Cybrary Exam Marketplace](https://www.cybrary.it/info/certification-exam-marketplace/) (US only) and [GetCertified4Less](https://getcertified4less.com/comptia-network-certification/}. If you are a student or an active member in the military, many vendors provide discounted exam rates. CompTIA also has beta exams for $50 every now and then. Microsoft offers free exam vouchers for completing challenges. Juniper offers discount rates from time to time.
 
-When it comes to whether or not to get a degree, that is again a personal choice. If you decide to go to a college or university, consider how much it will cost you or how much debt you will end up with at the end. There are different ways of approaching college (such as attending part-time or while working or completely online) and there are also cheaper options out there such as Western Governors University (WGU). 
+When it comes to whether or not to get a degree, that is again a personal choice. If you decide to go to a college or university, consider how much it will cost you or how much debt you will end up with at the end.
+
+> Rule of Thumb: Total student loan debt after graduation < Annual starting salary
+>
+> If the roles you are looking at for entry level roles in your area pay a starting salary of $50,000, then you should look to take out no more than $50,000 in total student loans. Of course, avoid taking out loans and make sure to take out the least amount needed for tuition and associated costs. Check out the following resources for more information, [_What is Reasonable and Affordable Debt_](https://www.collegeavestudentloans.com/blog/what-is-reasonable-and-affordable-debt/) and [_How Much College Debt is Too Much?_](https://www.bankrate.com/finance/college-finance/how-much-college-debt-is-too-much-1.aspx).
+
+If you think college is right for you, there are many options (such as attending part-time or while working or completely online) and there are also cheaper options out there such as [Western Governors University (WGU)](https://www.wgu.edu/online-it-degrees/bachelors-programs.html). Employers sometimes offer tuition reimbursement - reach out to someone and see what the requirements are to receive these benefits.
 
 > If you are not interested in WGU, there are similar [options](https://www.reddit.com/r/ITCareerQuestions/comments/79acj9/here_are_some_alternatives_to_wgu_for_an_online/) you can check out.
