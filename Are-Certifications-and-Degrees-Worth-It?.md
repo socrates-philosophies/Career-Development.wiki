@@ -16,7 +16,7 @@ Let's do an analysis of time and money for someone looking to get into IT as a h
 | :------------- | :----------: |
 | Time          | 6 months       |
 | CompTIA Network+ | $273 (discount applied) |
-| CCNA | $300 |
+| Cisco Certified Network Associate (CCNA) | $300 |
 | CompTIA Security+  | $296 (discount applied) |
 | Online learning platform | $300 ($50/month for 6 months) |
 |  Total cost | $1169 |
@@ -25,6 +25,12 @@ Let's do an analysis of time and money for someone looking to get into IT as a h
 The individual earned both the Network+ and CCNA which will serve well when applying to networking and help desk roles, and the Security+ which is good when applying to security roles. The initial investment was less than $1200 to earn certifications that will help the individual most likely get a job paying at least $37500 (note that in many areas, the starting pay is more than that). Was that $1200 well-spent? Only the individual will be able to answer that.
 
 It rarely hurts to have more certifications as long as earning them is done with purpose and not just to collect them. Take a look at this curated [list of certifications](https://pauljerimy.com/security-certification-roadmap/), but make sure you have a good certification plan for your career path that will help you grow technically and eventually gain access to higher level roles.
+
+Foundational Certifications (good starting point for any technical IT role):
+
+    CompTIA A+ (optional): good for hardware knowledge, starting in help desk or desktop support
+    CompTIA Network+: good for networking knowledge and preparing for the Cisco Certified Network Associate (CCNA) certification
+    CompTIA Security+: good for information security knowledge
 
 > Be on the look out for discount prices. Check out [Cybrary Exam Marketplace](https://www.cybrary.it/info/certification-exam-marketplace/) (US only) and [GetCertified4Less](https://getcertified4less.com/comptia-network-certification/}. If you are a student or an active member in the military, many vendors provide discounted exam rates. CompTIA also has beta exams for $50 every now and then. Microsoft offers free exam vouchers for completing challenges. Juniper offers discount rates from time to time.
 
