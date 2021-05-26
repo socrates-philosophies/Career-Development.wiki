@@ -68,11 +68,11 @@ You will want to show potential employers the skills you have gained in your stu
 
 ### Step 4 _(optional)_: Earn certifications.
 
-**Foundational Certifications:**
+**Foundational Certifications (good starting point for any technical IT role):**
 
-* CompTIA A+ (optional): good for hardware knowledge, starting in help desk or desktop support
-* CompTIA Network+: good for networking knowledge and preparing for the Cisco Certified Network Associate (CCNA) certification
-* CompTIA Security+: good for information security knowledge
+    CompTIA A+ (optional): hardware knowledge, starting in help desk or desktop support
+    CompTIA Network+: networking knowledge and preparing for the Cisco Certified Network Associate (CCNA) certification
+    CompTIA Security+: information security knowledge (beneficial to study networking)
 
 > Note: You don't have to sit for all these exams but it is good to learn from each certification, especially if you plan on pursuing a technical role in IT. While this step is optional, there are many benefits to earning certifications. 
 
