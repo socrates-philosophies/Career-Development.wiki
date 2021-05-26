@@ -28,9 +28,9 @@ It rarely hurts to have more certifications as long as earning them is done with
 
 Foundational Certifications (good starting point for any technical IT role):
 
-    CompTIA A+ (optional): good for hardware knowledge, starting in help desk or desktop support
-    CompTIA Network+: good for networking knowledge and preparing for the Cisco Certified Network Associate (CCNA) certification
-    CompTIA Security+: good for information security knowledge
+    CompTIA A+ (optional): hardware knowledge, starting in help desk or desktop support
+    CompTIA Network+: networking knowledge and preparing for the Cisco Certified Network Associate (CCNA) certification
+    CompTIA Security+: information security knowledge
 
 > Be on the look out for discount prices. Check out [Cybrary Exam Marketplace](https://www.cybrary.it/info/certification-exam-marketplace/) (US only) and [GetCertified4Less](https://getcertified4less.com/comptia-network-certification/}. If you are a student or an active member in the military, many vendors provide discounted exam rates. CompTIA also has beta exams for $50 every now and then. Microsoft offers free exam vouchers for completing challenges. Juniper offers discount rates from time to time.
 
