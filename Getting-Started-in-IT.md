@@ -82,6 +82,17 @@ Fundamental knowledge and skills you may gain:
 * [CompTIA Network+](https://www.comptia.org/certifications/network): networking concepts, appropriate cabling, network operations, network security, network troubleshooting and tools.
 * [CompTIA Security+](https://www.comptia.org/certifications/security): attacks, threats, and vulnerabilities, architecture and design, access management, operations and incident response, governance, risk, and compliance.
 
+_Sample of Skills for Other Certifications:_
+
+* [SSCP](https://www.credly.com/org/isc2/badge/systems-security-certified-practitioner-sscp): Application security, Incident Recovery, Network Security, Risk Analysis, Risk Identification, Systems Security, etc.
+* [CCNA](https://www.credly.com/org/cisco/badge/ccna): Network Fundamentals, Automation, IP Services, etc.
+* [Cloud+](https://www.credly.com/org/comptia/badge/comptia-cloud-ce-certification.1): Business Continuity, Cloud Resource Provisioning, Cloud Security, Cloud Troubleshooting, Configurations & Deployment, etc.
+* [CySA+](https://www.credly.com/org/comptia/badge/comptia-cysa-ce-certification): Incident Response, Risk Management, Vulnerability Analysis, Vulnerability Management, etc.
+* [Pentest+](https://www.credly.com/org/comptia/badge/comptia-pentest-ce-certification): Attacks and Exploitation, Information Gathering, Planning and Scoping, Reconnaissance, Vulnerability Assessment, Vulnerability Management, etc.
+
+> Check out [Credly](www.credly.com) for a complete list of the skills tags associated with certifications and career roles you can include on your resume and / or LinkedIn profile.
+
+
 ### Step 5: Get an entry-level role in IT.
 
 After having between 2 - 4 projects under your belt and completing one or all of the foundational certifications above, start applying for entry-level / junior level jobs. Start sending out your resume once you can have a conversation about the skills and training you have listed on your resume. You'll have plenty of rejections, but it is part of the learning process. 
