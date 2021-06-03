@@ -87,3 +87,5 @@ Fundamental knowledge and skills you may gain:
 After having between 2 - 4 projects under your belt and completing one or all of the foundational certifications above, start applying for entry-level / junior level jobs. Start sending out your resume once you can have a conversation about the skills and training you have listed on your resume. You'll have plenty of rejections, but it is part of the learning process. 
 
 > **(This process is cyclical and should be used as a guide on your IT career journey. You will constantly update your skills and earn certifications that you are interested in that may help with job promotions and career progression.)**
+
+Step 6: Specialize in an IT role, such as a security role - SOC Analyst, Forensics Analyst, Penetration Tester, Threat Hunter, IT Security Auditor, etc. Check out the [Getting Started: Cyber Security Career](https://github.com/socrates-philosophies/Career-Development/wiki/Getting-Started:-Cyber-Security-Career) post.
