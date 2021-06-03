@@ -76,6 +76,12 @@ You will want to show potential employers the skills you have gained in your stu
 
 > Note: You don't have to sit for all these exams but it is good to learn from each certification, especially if you plan on pursuing a technical role in IT. While this step is optional, there are many benefits to earning certifications. 
 
+Fundamental knowledge and skills you may gain:
+
+* [CompTIA A+](https://www.comptia.org/certifications/a): hardware identification, network connections, installation and configuration of physical devices, installing and supporting operating systems, hardware and network troubleshooting, virtualization, software troubleshooting, identifying security vulnerabilities, operational procedures.
+* [CompTIA Network+](https://www.comptia.org/certifications/network): networking concepts, appropriate cabling, network operations, network security, network troubleshooting and tools.
+* [CompTIA Security+](https://www.comptia.org/certifications/security): attacks, threats, and vulnerabilities, architecture and design, access management, operations and incident response, governance, risk, and compliance.
+
 ### Step 5: Get an entry-level role in IT.
 
 After having between 2 - 4 projects under your belt and completing one or all of the foundational certifications above, start applying for entry-level / junior level jobs. Start sending out your resume once you can have a conversation about the skills and training you have listed on your resume. You'll have plenty of rejections, but it is part of the learning process. 
