@@ -14,6 +14,6 @@ Check out the following pages:
     - [Dev(Sec)Ops](https://github.com/socrates-philosophies/Career-Development/wiki/Getting-Started:-DevOps-or-Dev(Sec)Ops-Engineer-Career)
     - [Podcast Series: Breaking Into Cybersecurity](https://github.com/socrates-philosophies/Career-Development/wiki/Series:-Breaking-Into-Cybersecurity-(Spotify-Podcast)-Episode-Guide-and-Resources)
 
->Disclaimer: The views, opinions, and information in this repository are solely those of the original author and contributor, and does not constitute career advice. The content here is for informational purposes only, and because each person's situation is unique, please use content at your discretion.
+> Disclaimer: The views, opinions, and information in this repository are solely those of the original author and contributor, and does not constitute career advice. The content here is for informational purposes only, and because each person's situation is unique, please use content at your discretion.
 >
 > I am the original author of this repository. Portions of this work may be used if credited appropriately. Please cite accordingly (https://github.com/socrates-philosophies/Career-Development).
