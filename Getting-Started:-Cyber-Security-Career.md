@@ -2,10 +2,14 @@ Before continuing with this section, make sure to check out, [Getting Started in
 
 **What is your intended area of specialization in cyber security?**
 
-Cyber / Information Security is a big space with focuses in areas such as network security, risk management, malware analysis, defensive and / or offensive security, cloud security, IoT, forensics, incident response, etc.
+Cyber / Information Security is a big space with focuses in areas such as network security, risk management, malware analysis, defensive and / or offensive security, cloud security, IoT, forensics, incident response, etc. It is important to determine what interests you so that you can choose a specialization to focus your learning.
 
 > Avoid [Shiny Object Syndrome](https://cristinamagro.com/shiny-object-syndrome-in-cybersecurity/) by focusing on one specialization and certification at a time.
 
 **Earn specialization certifications.**
 
-Check out a nice compilation by discipline [here](https://pauljerimy.com/security-certification-roadmap/).
+Check out a nice compilation by discipline [here](https://pauljerimy.com/security-certification-roadmap/). Notice that some certifications and skills span multiple disciplines. It doesn't hurt to earn certifications from other areas that can complement your specialization.
+
+
+
+
