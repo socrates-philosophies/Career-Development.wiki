@@ -23,7 +23,7 @@ There are a few other [certifications](https://pauljerimy.com/security-certifica
 
 > Be on the look out for discount prices. Check out [Cybrary Exam Marketplace](https://www.cybrary.it/info/certification-exam-marketplace/) (US only) and [GetCertified4Less](https://getcertified4less.com/comptia-network-certification/). If you are a student or an active member in the military, many vendors provide discounted exam rates. CompTIA also has beta exams for $50 every now and then.
 
-### Keywords to use when searching for jobs on sites like Indeed, Linkedin, ZipRecruiter, etc.:
+### Keywords to use when searching for jobs:
 
 * IT Auditor
 * IT Internal Auditor
