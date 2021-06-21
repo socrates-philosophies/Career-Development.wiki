@@ -32,10 +32,21 @@ There are a few other [certifications](https://pauljerimy.com/security-certifica
 * Compliance Analyst
 * Risk and Compliance Analyst
 
-### Further Resources (Free and Paid):
+### Further Resources:
+
+Free:
 
 * [edX: Cybersecurity Compliance and System Administration](https://www.edx.org/course/cybersecurity-system-administration-and-framework-security)
-* [Udemy; Cyber Security A-Z: Masterclass Course for Non-Techies](https://www.udemy.com/course/iso-information-security-management-system/)
-* [PluralSight: CISA (Certified Information Systems Auditor)](https://app.pluralsight.com/paths/certificate/cisar-certified-information-systems-auditorr)
-* [Cybrary: NIST 800-171 Controlled Unclassified Information](https://www.cybrary.it/course/nist-800-171-controlled-unclassified-information-course/)
 * [YouTube: ISO 27001 Introduction | ISO 27001 - Mastering Audit Techniques](https://www.youtube.com/watch?v=3r2l0KeiKi8)
+
+Paid:
+
+* [Infosec Institute: CISA Learning Path](https://www.infosecinstitute.com/skills/learning-paths/isaca-cisa/)
+* [Udemy: Cyber Security A-Z: Masterclass Course for Non-Techies](https://www.udemy.com/course/iso-information-security-management-system/)
+* [PluralSight: CISA (Certified Information Systems Auditor)](https://app.pluralsight.com/paths/certificate/cisar-certified-information-systems-auditorr)
+* [Cybrary: Certified Information System Auditor (CISA)](https://www.cybrary.it/course/cisa/)
+* [Cybrary: Certified Information Security Manager (CISM)](https://www.cybrary.it/course/cism/)
+* [Cybrary: NIST 800-171 Controlled Unclassified Information](https://www.cybrary.it/course/nist-800-171-controlled-unclassified-information-course/)
+* [LinkedIn Learning: Become a Certified Information Systems Auditor (CISA) Learning Path](https://www.linkedin.com/learning/paths/become-a-certified-information-systems-auditor-cisa)
+
+> Many sites provide free trials for a week to a month.
