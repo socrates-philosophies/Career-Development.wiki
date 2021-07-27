@@ -78,10 +78,12 @@ _Cloud:_
 * [Cloud Security Podcast](https://open.spotify.com/show/6LZgeh4GecRYPc0WrwMB4I?si=5ea494a7a5d9406f)
 * [The Cloud Security Mindset](https://open.spotify.com/show/15oGl4WAd9Cy9LZ7K0oT33?si=wK97Qk-kQzWKywxkwSJgXg)
 * [Leaders in Cloud](https://open.spotify.com/show/5lrIVYMGRELQ07CkZn4mQl?si=QQ8pu2zyTyib7k947Xpc2Q)
+* [How to Become a Cloud Engineer](https://www.youtube.com/watch?v=7i1WMGxyt4Q)
+* [Learn the Fundamentals of Cloud Computing in 6 Months](https://github.com/madebygps/self-taught-guide-to-cloud-computing)
 
 _Industrial Control Systems:_
 
-* [(CS) AI Podcast Show)](https://open.spotify.com/show/7JVVSdCidMxXXeGtVLnHMS?si=p5hMMCiERv2Ys2ycZ3lA6Q)
+* [(CS) AI Podcast Show](https://open.spotify.com/show/7JVVSdCidMxXXeGtVLnHMS?si=p5hMMCiERv2Ys2ycZ3lA6Q)
 
 _Privacy:_
 
