@@ -1,12 +1,12 @@
 Before continuing with this section, make sure to check out, [Getting Started in IT](https://github.com/socrates-philosophies/Career-Development/wiki/Getting-Started-in-IT), as the building blocks for a cybersecurity career start by understanding the elements of IT.
 
-**What is your intended area of specialization in cyber security?**
+## What is your intended area of specialization in cyber security?
 
 Cyber / Information Security is a big space with focuses in areas such as network security, risk management, malware analysis, defensive and / or offensive security, cloud security, IoT, forensics, incident response, etc. It is important to determine what interests you so that you can choose a specialization to focus your learning.
 
 > Avoid [Shiny Object Syndrome](https://cristinamagro.com/shiny-object-syndrome-in-cybersecurity/) by focusing on one specialization and certification at a time.
 
-**Practice the skills needed for your specialization.**
+### Practice the skills needed for your specialization.
 
 There are many ways to get hands-on practice for the skills in your specialization - create a home lab (physical and / or virtual (VMware or VirtualBox)), step-by-step online labs (on a learning platform like Cybrary or PluralSight), hacking sites (TryHackMe, HackTheBox, OverTheWire, VulnHub), participate in Capture-the-Flag (CTF) events, hackathons, conferences, studying for certifications, writing a thesis, etc.
 
@@ -26,6 +26,11 @@ _Sample of Certification Skills:_
 
 > Check out [Credly](www.credly.com) for a complete list of the skills tags associated with certifications and career roles you can include on your resume and / or LinkedIn profile.
 
-**Earn specialization certifications.**
+### Earn specialization certifications.
 
 Check out a nice compilation by discipline [here](https://pauljerimy.com/security-certification-roadmap/). Notice that some certifications and skills span multiple disciplines. It doesn't hurt to earn certifications from other areas that can complement your specialization.
+
+## Resources:
+
+* [The Fundamentals, Education & Certifications, Fields and Niches](https://tisiphone.net/2015/10/12/starting-an-infosec-career-the-megamix-chapters-1-3/)
+* [Blue Team and Red Team Careers](https://tisiphone.net/2015/11/08/starting-an-infosec-career-the-megamix-chapters-4-5/)
