@@ -1,8 +1,10 @@
 Before continuing with this section, make sure to check out, [Getting Started in IT](https://github.com/socrates-philosophies/Career-Development/wiki/Getting-Started-in-IT), as the building blocks for a cybersecurity career start by understanding the elements of IT.
 
-## What is your intended area of specialization in cyber security?
+## What is your intended area of specialization in cyber / information security?
 
-Cyber / Information Security is a big space with focuses in areas such as network security, risk management, malware analysis, defensive and / or offensive security, cloud security, IoT, forensics, incident response, etc. It is important to determine what interests you so that you can choose a specialization to focus your learning.
+> Note: cyber / information security is a specialized area in IT. It is expected that you have several years of experience before transitioning; therefore it is very rare to find entry-level / junior roles.
+
+Cyber / information security is a big space with focuses in areas such as network security, risk management, malware analysis, defensive and / or offensive security, cloud security, IoT, forensics, incident response, etc. It is important to determine what interests you so that you can choose a specialization to focus your learning.
 
 > Avoid [Shiny Object Syndrome](https://cristinamagro.com/shiny-object-syndrome-in-cybersecurity/) by focusing on one specialization and certification at a time.
 
@@ -32,5 +34,17 @@ Check out a nice compilation by discipline [here](https://pauljerimy.com/securit
 
 ## Resources:
 
+* [The Cybersecurity Career and Job Hunting Guide](https://www.cyberhuntingguide.net/)
 * [The Fundamentals, Education & Certifications, Fields and Niches](https://tisiphone.net/2015/10/12/starting-an-infosec-career-the-megamix-chapters-1-3/)
 * [Blue Team and Red Team Careers](https://tisiphone.net/2015/11/08/starting-an-infosec-career-the-megamix-chapters-4-5/)
+
+### Discord Channels:
+
+* [Wild West Hackin' Fest](https://discord.com/invite/wwhf)
+* [Simply Cyber](https://discord.gg/pXueMZNfFV)
+* [Certification Station](https://discord.com/invite/certstation)
+* [The Cyber Mentor](https://discord.com/invite/tcm)
+* [TryHackMe](https://discord.gg/tryhackme)
+* [HacktheBox](https://discord.com/invite/hackthebox)
+* [SecurityBlueTeam](https://discord.gg/gEUeKm8)
+* [InfoSec Prep](https://discord.com/invite/infosecprep)
