@@ -1,4 +1,4 @@
-There are a lot of resources out there. Doesn't matter which ones you decide to go with - find the ones you like, join their social media channels, and check in regularly to see what is happening in the world (a couple of times a week is fine).
+There are a lot of resources out there. Doesn't matter which ones you decide to go with - find the ones you like, join their social media channels, and check in regularly to see what is happening in the world (a couple of times a week is fine). Pick a handful or resources so that you aren't overwhelmed: 1 or 2 main social media platforms, following a handful of channels, and 2 - 4 news outlets.
 
 # Social Media:
 
@@ -26,22 +26,32 @@ There are a lot of resources out there. Doesn't matter which ones you decide to 
 
 _Linux:_
 
-* https://www.twitch.tv/rwxrob
-* https://www.twitch.tv/linuxtips (Portuguese)
+* [rwxrob](https://www.twitch.tv/rwxrob)
+* [LINUXtips](https://www.twitch.tv/linuxtips) (Portuguese)
 
 _Hacking:_
 
-* https://www.twitch.tv/hackthebox/
-* https://www.twitch.tv/thecybermentor
+* [HacktheBox](https://www.twitch.tv/hackthebox/)
+* [The Cyber Mentor](https://www.twitch.tv/thecybermentor)
 
 # News:
 
-* https://www.thehackernews.com
-* https://www.darkreading.com
+* [The Hacker News](https://www.thehackernews.com)
+* [Threat Post](https://threatpost.com)
+* [Dark Reading](https://www.darkreading.com)
+* [Health IT Security](https://healthitsecurity.com/)
+* [CISO Series](https://cisoseries.com)
+* [ZDNet](https://www.zdnet.com)
+* [Security Magazine](https://www.securitymagazine.com)
+* [CSO](https://www.csoonline.com)
+* [Recorded Future](https://recordedfuture.com/cyber-daily)
+* [TechRadar](https://www.techradar.com)
+* [Cyware](https://cyware.com)
 
 # Podcasts:
 
-* https://digitalguardian.com/blog/best-information-security-podcasts
+* [Your Cyber Path](https://www.yourcyberpath.com/podcasts/)
+* [Top 35 Information Security Podcasts](https://digitalguardian.com/blog/best-information-security-podcasts)
 
 ### Spotify: 
 
