@@ -63,8 +63,9 @@ You will want to show potential employers the skills you have gained in your stu
 
 **Resources:**
 
-* Cyber Security Career Advice: https://youtu.be/34D6X-FK7C8
-* Cybersecurity Education Options: https://www.youtube.com/watch?v=BlMgY06kG3M
+* [The Cybersecurity Career and Job Hunting Guide](https://www.cyberhuntingguide.net/)
+* [Career Advice in Cyber Security](https://youtu.be/34D6X-FK7C8)
+* [Cybersecurity Education Options](https://www.youtube.com/watch?v=BlMgY06kG3M)
 
 ### Step 4 _(optional)_: Earn certifications.
 
