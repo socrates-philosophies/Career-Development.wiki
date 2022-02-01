@@ -3,9 +3,9 @@ Welcome! In this Wiki, you will find my resume guide as well as thoughts on buil
 Check out the following pages:
 
 * [Resume Guide](https://github.com/socrates-philosophies/Career-Development/wiki/1.-Resume-Guide)
-* [Example Resume](https://github.com/socrates-philosophies/Career-Development/wiki/2.-Example-Resume)
+* [Example Resume](https://github.com/socrates-philosophies/Career-Development/wiki/2.-Example-Resume-(Career-Transition))
 * [Resume FAQs](https://github.com/socrates-philosophies/Career-Development/wiki/3.-Resume-Frequently-Asked-Questions)
-* [Mock Interviews](https://github.com/socrates-philosophies/Career-Development/wiki/4.-Mock-Interviews)
+* [Mock Interviews](https://github.com/socrates-philosophies/Career-Development/wiki/5.-Mock-Interviews)
 * [Project Ideas](https://github.com/socrates-philosophies/Career-Development/wiki/7.-Project-Ideas)
 * [Resume, Cover Letter, and Interview Resources](https://github.com/socrates-philosophies/Career-Development/wiki/4.-Resume,-Cover-Letter,-and-Interview-Resources) <br />
 * Getting Started Series:
